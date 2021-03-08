@@ -72,6 +72,32 @@ As despesas mensais seriam o salário dos funcionários R$8000, a hospedagem do 
 | Período de Retorno   | N/A              |
 | CAC                  | R$ 281,91        |
 
+| Churn Rate    |       |
+|---------------|-------|
+| jan/21-feb/21 | 13,6% |
+| feb/21-mar/21 | 8%    |
+| mar/21-abr/21 | 3,7%  |
+| abr/21-mai/21 | 3,8%  |
+| mai/21-jun/21 | 16%   |
+| jun/21-jul/21 | 0%    |
+| jul/21-ago/21 | 13,8% |
+| ago/21-set/21 | 4%    |
+| set/21-out/21 | 0%    |
+| out/21-nov/21 | 11,5% |
+| nov/21-dec/21 | 3,4%  |
+| dec/21-jan/21 | 10%   |
+| jan/22-feb/22 | 9,1%  |
+| feb/22-mar/22 | 5,5%  |
+| mar/22-abr/22 | 0%    |
+| abr/22-mai/22 | 2,9%  |
+| mai/22-jun/22 | 2,8%  |
+| jun/22-jul/22 | 5,5%  |
+| jul/22-ago/22 | 2,6%  |
+| ago/22-set/22 | 0%    |
+| set/22-out/22 | 5,2%  |
+| out/22-nov/22 | 2,7%  |
+| nov/22-dec/22 | 7,9%  |
+
 ## Benefícios:
 * Centralização e facilitação do acesso dos consumidores para pedir uma refeição;
 * Simplificação na comunicação entre os clientes e os responsáveis pela refeição;
