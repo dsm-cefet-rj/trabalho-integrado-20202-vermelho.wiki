@@ -2,22 +2,36 @@
 Aplicativo que simplifique tarefas diárias da hotelaria, com o objetivo de atrair mais clientes e diminuir o trabalho/custo dos funcionários.
 
 ## Business Case: 
-O aprimoramento do serviço em uma hotelaria, seja na comodidade ou na dinâmica do hotel, são fundamentais para atrair clientes e mantê-los, principalmente quando a hotelaria começa a expandir-se. Com maior número de quartos, eventos e cardápio, o acesso a tantas opções por parte dos clientes pode ser confuso, para isso, um aplicativo que centralize o acesso dos consumidores pode servir como excelente canal de negócios e comunicação, ao invés de precisar se comunicar com os funcionários diretamente tanto para realizar pedidos quanto para tirar dúvidas com relação às datas dos eventos que ocorrem internamente.
+O aprimoramento do serviço em uma hotelaria, seja na comodidade ou na dinâmica do hotel, são fundamentais para atrair clientes e mantê-los, principalmente quando a hotelaria começa a expandir-se. 
+
+Com maior número de quartos, eventos e cardápio, o acesso a tantas opções por parte dos clientes pode ser confuso, para isso, um aplicativo que centralize o acesso dos consumidores pode servir como excelente canal de negócios e comunicação, ao invés de precisar se comunicar com os funcionários diretamente tanto para realizar pedidos quanto para tirar dúvidas com relação às datas dos eventos que ocorrem internamente.
 
 ## Processo de Negócio Principal: 
-Primeiro o funcionário cria o cardápio com as refeições a serem vendidas para o consumidor, que terá sua conta criada a partir do momento em que é registrado pela recepção do hotel. O consumidor seleciona as opções, entre as previamente oferecidas, e clica em fazer o pedido. O aplicativo então gera um código do pedido que será exibido para o cliente e para os responsáveis pela refeição, que poderão ver em qual quarto o pedido será entregue. O funcionário encaminha o pedido e clica no botão ‘Pedido Finalizado’.
+Primeiro o funcionário cria o cardápio com as refeições a serem vendidas para o consumidor, que terá sua conta criada a partir do momento em que é registrado pela recepção do hotel. 
+
+O consumidor seleciona as opções, entre as previamente oferecidas, e clica em fazer o pedido. O aplicativo então gera um código do pedido que será exibido para o cliente e para os responsáveis pela refeição, que poderão ver em qual quarto o pedido será entregue. O funcionário encaminha o pedido e clica no botão ‘Pedido Finalizado’.
 
 ## Entidades: 
 Evento, Refeição, Pedido, Cardápio.
 
 ## Casos de uso: 
-Manutenção de Refeições ( 4 casos de uso - CRUD), Manutenção de Cárdapio( 4 casos de uso – CRUD), Manutenção de Pedidos (3 casos de uso – Read, Delete, Create), Finaliza Pedido ( Funcionário sinaliza que está pronto).
+* Manutenção de Refeições (4 casos de uso - CRUD);
+* Manutenção de Cárdapio (4 casos de uso – CRUD);
+* Manutenção de Pedidos (3 casos de uso – Read, Delete, Create);
+* Finaliza Pedido (Funcionário sinaliza que está pronto).
 
 ## Telas a projetar em HTML: 
-Criar Cardápio, Criar Refeição, Ver cardápio, Realizar pedido, Ver Pedidos. 5 telas onde ocorre o processo de negócio principal gerando o valor para o cliente.
+5 telas onde ocorre o processo de negócio principal gerando o valor para o cliente.
+
+* Criar Cardápio;
+* Criar Refeição;
+* Ver cardápio;
+* Realizar pedido;
+* Ver Pedidos.
 
 # Despesas:
 Como investimento inicial, levamos em consideração o desenvolvimento do site com custo de R$8.000, o registro do domínio do site que custa R$40 e a hospedagem do site que custa R$20, totalizando R$8.060.
+
 As despesas mensais seriam o salário dos funcionários R$8000, a hospedagem do site R$20, a manutenção do site R$200, produção de conteúdo e marketing R$500. A despesa anual seria apenas o domínio do site R$40.
 
 ## Tabela Financeira:
@@ -57,3 +71,20 @@ As despesas mensais seriam o salário dos funcionários R$8000, a hospedagem do 
 | IBC                  | 4,698506807      |
 | Período de Retorno   | N/A              |
 | CAC                  | R$ 281,91        |
+
+## Benefícios:
+* Centralização e facilitação do acesso dos consumidores para pedir uma refeição;
+* Simplificação na comunicação entre os clientes e os responsáveis pela refeição;
+* Agilização nos processos de anotar pedidos, e de preparo e entrega da refeição;
+* Diminuição no trabalho/custo dos funcionários;
+* Manutenção do distanciamento social durante a pandemia;
+* Diminuição no impacto ambiental por utilizar menos papel para apresentar o cardápio e para registrar pedidos.
+
+## Riscos:
+* Funcionários não-aptos ao uso do software;
+* Baixa procura por hotéis durante a pandemia;
+* Outras empresas já possuem softwares semelhantes ou melhores:
+	* Webrezpro
+	* Hotelogix
+	* Sirvoy
+	* Ezee Absolute
