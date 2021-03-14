@@ -64,13 +64,9 @@ As despesas mensais seriam o salário dos funcionários R$8000, a hospedagem do 
 | 23              | R$ 9.070,00 | R$ 8.520,00      | -R$ 108.990,00      | 142      |
 | 24              | R$ 9.120,00 | R$ 9.000,00      | -R$ 109.110,00      | 150      |
 
-| Investimento Inicial | R$ 8.060,00      |
-|----------------------|------------------|
-| TMA                  | 2%               |
-| VPL                  | -R$ 1.380.300,29 |
-| IBC                  | -6,2167          |
-| Período de Retorno   | N/A              |
-| CAC                  | R$ 113,69        |
+| Investimento Inicial | TMA | VPL              | IBC     | Período de Retorno | CAC       |
+|----------------------|-----|------------------|---------|--------------------|-----------|
+| R$ 8.060,00          | 2%  | -R$ 1.380.300,29 | -6,2167 | N/A                | R$ 113,69 |
 
 ## Benefícios:
 * Centralização e facilitação do acesso dos consumidores para pedir uma refeição;
