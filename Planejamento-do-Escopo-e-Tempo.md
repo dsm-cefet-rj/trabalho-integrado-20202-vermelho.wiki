@@ -24,4 +24,4 @@ Gerenciamento e organização de eventos.
 ![](https://i.imgur.com/yI78QSy.png)
 
 # Cronograma
-![](https://i.imgur.com/XyjUzRj.png)
+![](https://i.imgur.com/t8TIMkE.png)
