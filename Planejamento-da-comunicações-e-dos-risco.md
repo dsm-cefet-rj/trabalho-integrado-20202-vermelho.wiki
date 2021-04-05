@@ -1,3 +1,10 @@
+## EAR
+![](https://i.imgur.com/lMJnpFk.png)
+
+![](https://i.imgur.com/sQBLU0t.png)
+
+## Planilha dos Riscos
+
 **Numero de risco**|**Categoria de risco**|**Descrição do risco indentificado**|**Probabilidade**|**Severidade**|**Nivel de controle**|**Significancia**|**Estrategia**|**Plano de ação**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 1.1|Funcionarios            não-apto|Existe a possibilidade de alguns funcionários não estarem aptos ao uso do software, diminuindo o interesse do hotel em adquerir o software|1|5|10|16|Mitigar|Fazer com que a plataforma do software seja intuitiva e dinamica, tornando-a facil de aprender mesmo para aqueles sem muita experiência 
