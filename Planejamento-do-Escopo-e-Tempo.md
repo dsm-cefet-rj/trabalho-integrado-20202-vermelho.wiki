@@ -21,7 +21,7 @@ Programa para gerenciamento de hotelaria, com foco principal na criação de car
 Gerenciamento e organização de eventos.
 
 # WBS
-![](https://i.imgur.com/yI78QSy.png)
+![](https://i.imgur.com/5iqnJc8.png)
 
 # Cronograma
 ![](https://i.imgur.com/t8TIMkE.png)
