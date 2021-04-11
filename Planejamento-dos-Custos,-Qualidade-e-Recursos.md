@@ -1,20 +1,10 @@
 ## Plano de Qualidade
 
-Depois de cada entrega, testes serão feitos para verificar se as funcionalidades estão funcionando da forma correta. Caso haja algum erro, o diagrama causa-efeito será usado para detectar quais as possíveis causas para o erro.
+### Inspeções
+Semanalmente, depois de cada entrega, ocorrerá uma verificação de tudo que foi feito, procurando melhorar o código, deixando-o mais legível e optimizado, além de bugs, além de alterações na documentação do projeto caso seja necessário. Caso haja algum erro, o diagrama causa-efeito será usado para detectar quais as possíveis causas para o erro.
 
-As seguintes funcionalidades devem estar conforme:
-
-Criar Cardápio: O funcionário deve poder criar um cardápio no sistema e todos os seus dados devem estar corretos, além de possuírem restrições para caso o usuário digite algum valor inválido ele seja alertado pelo sistema pedindo para corrigir os dados.
-
-Criar Refeição: O funcionário deve poder criar uma refeição no sistema e todos os seus dados devem estar corretos, além de possuírem restrições para caso o usuário digite algum valor inválido ele seja alertado pelo sistema pedindo para corrigir os dados.
-
-Ver cardápio: O usuário deve poder ver os cardápios registrados no sistema e seus dados devem estar corretos.
-
-Realizar pedido: O usuário deve poder realizar pedidos pelo sistema e seu pedido deve corresponder a uma refeição do sistema. O aplicativo deve gerar um código do pedido para permitir a consulta do mesmo posteriormente.
-
-Ver Pedidos: O usuário deve poder ver os pedidos realizados por ele anteriormente e seus pedidos devem ser válidos, ou seja, devem corresponder a uma refeição do sistema. Os funcionários podem ver os pedidos dos usuários para saber em qual quarto o pedido será entregue e finalizar o pedido.
-
-Também é preciso garantir que a estrutura do site esteja funcionando de acordo, fazendo testes de estresse se necessário.
+### Testes
+Depois que todas as entregas forem feitas, haverá um período de 2 semanas para a realização de testes. Nesses testes será verificado se as funcionalidades estão funcionando corretamente, além de checar se há bugs que passaram despercebidos durante as inspeções.
 
 ## Orçamento do Projeto
 
