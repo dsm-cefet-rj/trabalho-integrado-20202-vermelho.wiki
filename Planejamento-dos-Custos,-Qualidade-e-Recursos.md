@@ -8,18 +8,4 @@ Depois que todas as entregas forem feitas, haverá um período de 2 semanas para
 
 ## Orçamento do Projeto
 
-Despesas previstas no desenvolvimento do projeto e em sua manutenção.
-
-Despesas para criação do projeto
-* Custo para desenvolver: R$3.500,00
-* Registro do domínio: R$40,00
-* Hospedagem do site: R$20,00
-
-Despesas ao longo do projeto
-* Salário dos funcionários: R$8.000,00 / mês
-* Domínio: R$40,00 / ano
-* Hospedagem do site: R$20,00 / mês
-* Manutenção: R$200 / mês
-* Marketing: R$16.050,00
-
-Estimativa de Atrasos e Correções de Erros : R$1.250,00
+[Planilha do orçamento do projeto](https://drive.google.com/file/d/18UkTN3BxnEu3YgocwawV3OZS7vyCV90M/view?usp=sharing)
