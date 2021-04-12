@@ -1,2 +1,2 @@
 ## Status Report
-![](https://i.imgur.com/jJbDfZF.png)
+![](https://i.imgur.com/zod4L7x.png)
