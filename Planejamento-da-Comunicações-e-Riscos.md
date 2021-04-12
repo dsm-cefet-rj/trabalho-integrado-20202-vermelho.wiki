@@ -11,7 +11,7 @@
 
 Semanalmente aos sábados, acontecerá comunicações no projeto para discutir o que foi feito, qual o plano para a próxima semana e o que pode estar impedindo o time de avançar, ao fim de ter informações suficientes para se organizar melhor e executar as tarefas. O formato das comunicações acontecerá via texto no idioma Português (Brasil), contendo termos técnicos em Inglês.
 
-Também ocorre reuniões, em formato de vídeo chamada, semanalmente às segundas-feiras e quintas-feiras para entregas e apresentações das tarefas ao professor, onde ele passa o feedback de como está aquela tarefa e se é necessário alguma alteração. As entregas sobre a gerência do projeto ocorrem às segundas, através da página da Wiki no GitHub da equipe e as entregas relacionadas ao desenvolvimento do site ocorrem às quintas, no repositório do GitHub.
+Também ocorre reuniões em formato de vídeo chamada semanalmente às segundas-feiras, com os gerentes de projetos, e quintas-feiras, com os desenvolvedores, para entregas e apresentações das tarefas ao professor. Nessas reuniões, ele passa o feedback de como está aquela tarefa e se é necessário alguma alteração. As entregas sobre a gerência do projeto ocorrem às segundas, através da página da Wiki no GitHub da equipe e as entregas relacionadas ao desenvolvimento do site ocorrem às quintas, no repositório do GitHub.
 
 Canais de comunicação:
 * Microsoft Teams 
