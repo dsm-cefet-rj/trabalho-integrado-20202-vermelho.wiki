@@ -19,5 +19,5 @@ Nenhum teste foi realizado por enquanto. Eles só serão iniciados após a entre
 | Comunicações      | Data       | Status    | Canais                                                 |
 |-------------------|------------|-----------|--------------------------------------------------------|
 | Reunião de PSW    | 22/04/2021 | Realizado | Microsoft Teams - 2020_2 T.940003 - (GCC1415) PSW      |
-| Reunião do Grupo  | 24/04/2021 | Realizado | Microsoft Teams - 2020_2 - TI - Vermelho               |
+| Reunião do Grupo  | 24/04/2021 | Pendente   | Microsoft Teams - 2020_2 - TI - Vermelho               |
 | Reunião de Gestão | 26/04/2021 | Pendente  | Microsoft Teams - 2020_2 T.969696 - (GCC1414) GERÊNCIA |
