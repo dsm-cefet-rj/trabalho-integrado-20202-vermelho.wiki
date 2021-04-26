@@ -1,5 +1,5 @@
 ## Status Report
-incluir nova imagem
+![](https://i.imgur.com/zGNJiQe.png)
 
 ## Cálculo de Valor Agregado e os Índices de Desempenho de Prazo e Custos
 
