@@ -8,3 +8,8 @@ incluir nova imagem
 ## Report de Qualidade
 
 ## Report de Comunicação
+| Comunicações      | Data       | Status    |
+|-------------------|------------|-----------|
+| Reunião de PSW    | 22/04/2021 | Realizado |
+| Reunião do Grupo  | 24/04/2021 | Realizado |
+| Reunião de Gestão | 26/04/2021 | Pendente  |
