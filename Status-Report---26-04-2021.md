@@ -8,7 +8,7 @@
 ## Report de Qualidade
 
 ### Inspeção
-Foi realizado uma inspeção essa semana, chegou-se a conclusão de que os códigos não possuem erros a serem corrigidos até a próxima entrega. Além disso, seria interessante para os desenvolvedores realizarem comentários nos códigos para evitar erros e deixar o código mais legível para a equipe de gerência.
+Foi realizado uma inspeção essa semana, chegou-se a conclusão de que os códigos não possuem erros a serem corrigidos até a próxima entrega.
 
 A página de Issues do projeto não foi utilizada.
 
