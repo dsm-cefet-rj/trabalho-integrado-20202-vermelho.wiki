@@ -7,9 +7,12 @@ incluir nova imagem
 
 ## Report de Qualidade
 
+### Testes
+Nenhum teste foi realizado por enquanto. Eles só serão iniciados após a entrega de todas as tarefas principais.
+
 ## Report de Comunicação
-| Comunicações      | Data       | Status    |
-|-------------------|------------|-----------|
-| Reunião de PSW    | 22/04/2021 | Realizado |
-| Reunião do Grupo  | 24/04/2021 | Realizado |
-| Reunião de Gestão | 26/04/2021 | Pendente  |
+| Comunicações      | Data       | Status    | Meio de Comunicação               |
+|-------------------|------------|-----------|-----------------------------------|
+| Reunião de PSW    | 22/04/2021 | Realizado |Microsoft Teams - Teams de PSW     |
+| Reunião do Grupo  | 24/04/2021 | Realizado |Microsoft Teams - Teams do Grupo   |
+| Reunião de Gestão | 26/04/2021 | Pendente  |Microsoft Teams - Teams de Gerência|
