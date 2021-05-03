@@ -47,16 +47,15 @@ Nenhum risco novo foi encontrado
 
 | Parte Interessada | Individuo | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
 |-------------------|-----------|---------------|------------|--------|----------|--------|
-| Gestão            | Gabriel   |               |            |        | A P      |        |
-|                   | Lucas     |               |            |        | A P      |        |
+|            | Gabriel   |               |            |        | A P      |        |
+|       Gestão             | Lucas     |               |            |        | A P      |        |
 |                   | Pedro     |               |            |        | A P      |        |
 |                   | Sérgio    |               |            |        | A P      |        |
-
+| | | | | | | |
 | Patrocinador      | Diogo     |               |            |        |          | A P    |
-
-| Desenvolvimento   | Dennis    |               |            | A      | P        |        |
-|                   | Leonardo  |               |            | A      | P        |        |
-|                   | Nicole    |               |            | A      | P        |        |
+| | | | | | | |
+|Desenvolvimento            | Dennis    |               |            | A      | P        |        |
+|        | Leonardo  |               |            | A      | P        |        |
 
 | Sigla | Descrição             |
 |-------|-----------------------|
