@@ -48,7 +48,7 @@ Nenhum risco novo foi encontrado
 | Parte Interessada | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
 |-------------------|---------------|------------|--------|----------|--------|
 | Gestão            |               |            |        | A P      |        |
-| Patrocinador      |               |            |        | A P      |        |
+| Patrocinador      |               |            |        |          | A P    |
 | Desenvolvimento   |               |            | A      | P        |        |
 
 | Sigla | Descrição             |
