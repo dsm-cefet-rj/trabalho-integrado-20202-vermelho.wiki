@@ -51,7 +51,9 @@ Nenhum risco novo foi encontrado
 |                   | Lucas     |               |            |        | A P      |        |
 |                   | Pedro     |               |            |        | A P      |        |
 |                   | Sérgio    |               |            |        | A P      |        |
+
 | Patrocinador      | Diogo     |               |            |        |          | A P    |
+
 | Desenvolvimento   | Dennis    |               |            | A      | P        |        |
 |                   | Leonardo  |               |            | A      | P        |        |
 |                   | Nicole    |               |            | A      | P        |        |
