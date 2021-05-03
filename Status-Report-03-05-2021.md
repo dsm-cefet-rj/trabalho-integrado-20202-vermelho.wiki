@@ -45,4 +45,17 @@ Nenhum risco novo foi encontrado
 
 ## Partes Interessadas
 
+| Parte Interessada | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
+|-------------------|---------------|------------|--------|----------|--------|
+| Gestão            |               |            |        | A P      |        |
+| Patrocinador      |               |            |        | A P      |        |
+| Desenvolvimento   |               |            | A      | P        |        |
+
+| Sigla | Descrição             |
+|-------|-----------------------|
+| P     | Engajamento Planejado |
+| A     | Engajamento Atual     |
+
+Pela diferença de horários algumas vezes há dificuldade em realizar esta comunicação entre o grupo de desenvolvimento e gestão. Tornando o engajamento atual menor do que o planejado.
+
 [Grade de Planejamento de Engajamento](https://drive.google.com/file/d/18UkTN3BxnEu3YgocwawV3OZS7vyCV90M/view)
