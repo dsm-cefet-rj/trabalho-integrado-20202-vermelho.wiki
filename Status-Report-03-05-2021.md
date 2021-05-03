@@ -45,11 +45,16 @@ Nenhum risco novo foi encontrado
 
 ## Partes Interessadas
 
-| Parte Interessada | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
-|-------------------|---------------|------------|--------|----------|--------|
-| Gestão            |               |            |        | A P      |        |
-| Patrocinador      |               |            |        |          | A P    |
-| Desenvolvimento   |               |            | A      | P        |        |
+| Parte Interessada | Individuo | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
+|-------------------|-----------|---------------|------------|--------|----------|--------|
+| Gestão            | Gabriel   |               |            |        | A P      |        |
+|                   | Lucas     |               |            |        | A P      |        |
+|                   | Pedro     |               |            |        | A P      |        |
+|                   | Sérgio    |               |            |        | A P      |        |
+| Patrocinador      | Diogo     |               |            |        |          | A P    |
+| Desenvolvimento   | Dennis    |               |            | A      | P        |        |
+|                   | Leonardo  |               |            | A      | P        |        |
+|                   | Nicole    |               |            | A      | P        |        |
 
 | Sigla | Descrição             |
 |-------|-----------------------|
